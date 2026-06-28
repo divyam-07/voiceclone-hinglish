@@ -1,0 +1,19 @@
+# Core TTS — Coqui XTTS v2 (best multilingual zero-shot voice cloning with Hindi support)
+# Install PyTorch FIRST via setup.sh (needs CUDA-specific wheel)
+TTS>=0.22.0
+
+# Audio processing
+librosa>=0.10.0
+soundfile>=0.12.1
+pydub>=0.25.1
+
+# Language detection (no hardcoded word lists — uses Google CLD2)
+langdetect>=1.0.9
+
+# Number-to-words for natural speech ("25" → "twenty five")
+num2words>=0.5.13
+
+# Numerics / utilities
+numpy>=1.24.0
+tqdm>=4.65.0
+PyYAML>=6.0

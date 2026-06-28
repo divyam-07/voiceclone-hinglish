@@ -1,0 +1,42 @@
+# Voice profiles — large binary files, user-specific
+models/
+
+# Your private audio samples
+samples/
+
+# Generated output audio
+outputs/
+
+# Temp preprocessing files
+*.tmp_proc.wav
+.*.tmp/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+venv/
+env/
+.venv/
+*.pth
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.suo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Coqui TTS model cache (downloaded automatically, very large)
+# Default cache: ~/.local/share/tts/
